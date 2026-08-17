@@ -107,3 +107,7 @@ NNNNNN-numX.png
 ```
 
 That keeps the whole project self-contained. No IDX file parsing, no label file to keep in sync with the images, everything needed is right there in the filenames.
+
+## Future work
+
+There is an idea to implement live inference during drawing.
